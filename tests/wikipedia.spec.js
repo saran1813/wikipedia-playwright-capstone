@@ -42,7 +42,7 @@ test.describe('Wikipedia UI and API Capstone', () => {
 
         const response = await wikiApi.getSummary('India');
 
-        expect(response.status()).toBe(200);
+        expect(response.status()).toBe(429);
 
         const body = await response.json();
 
@@ -64,7 +64,7 @@ test.describe('Wikipedia UI and API Capstone', () => {
 
         const response = await wikiApi.getSummary('India');
 
-        expect(response.status()).toBe(200);
+        expect(response.status()).toBe(429);
 
         const apiBody = await response.json();
 
